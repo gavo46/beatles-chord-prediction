@@ -6,6 +6,5 @@ This model will be presented with a series of chords and return the best possibl
 Source: http://isophonics.net/files/annotations/The%20Beatles%20Annotations.tar.gz. 
 
 
-# Some decisions along the way:
--"Revolution 9" (often considered the worst Beatles song) was excluded from the dataset as there's no tonal center and largely comprises of avant-garde noise.
+
 
