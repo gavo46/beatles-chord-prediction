@@ -13,3 +13,4 @@ for file in files:
                 continue
             labels.append(line_as_list[2])
 
+print(Counter(labels).most_common(30))
