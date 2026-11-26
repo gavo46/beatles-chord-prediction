@@ -5,6 +5,8 @@ This model will be presented with a series of chords and return the best possibl
 
 Source: http://isophonics.net/files/annotations/The%20Beatles%20Annotations.tar.gz. 
 
-
+| Model | Top-1 Accuracy | Top-3 Accuracy |
+| Most-frequent-chord baseline | 8.3% | 31.1% |
+| Logistic regression (previous two chords) | 27.0% | 45.9% |
 
 
