@@ -11,8 +11,27 @@ Source: http://isophonics.net/files/annotations/The%20Beatles%20Annotations.tar.
 | Logistic regression (previous two chords) | 32.4% | 56.5% |
 
 # Sources
+http://isophonics.net/content/reference-annotations-beatle
+Download: http://isophonics.net/files/annotations/The%20Beatles%20Annotations.tar.gz
 
 # Setup and Running
+Run these commands to set it up:
+   cd data/raw
+    curl -L -o beatles.tar.gz "http://isophonics.net/files/annotations/The%20Beatles%20Annotations.tar.gz"
+    tar -xzf beatles.tar.gz
+
+    python3 -m venv .venv
+    source .venv/bin/activate
+    pip install -r requirements.txt
+
+    python3 src/preprocess.py    
+    python3 src/baseline.py      
+    python3 src/classifier.py   
 
 # File Desc.
+-parser.py - This takes the raw data and assigns it a key and bucket per chord.
+-preprocess.py - This transposes and splits pieces of data to use in the training and testing buckets randomly.
+-baseline.py - Assigns the baselines without any of the classifier logic.
+-classifier.py - Logistic regression model.
+-label_inventory.py - This was an auxiliary file to find the most common chords and data associated with them.
 
