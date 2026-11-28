@@ -8,3 +8,4 @@
     /(*) -> look at top
     #11, b13, b9, #9 -> look at root(s)
     dim, aug, hdim7, dim7, sus4, sus2, 5, 1 -> misc
+-I decided to transpose them all to one common key.

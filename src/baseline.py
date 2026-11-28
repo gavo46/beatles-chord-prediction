@@ -17,7 +17,7 @@ total = 0
 top_hit = 0
 top3_hits = 0
 for key in test:
-    for item in test[key][1:]:
+    for item in test[key][2:]:
         total += 1
         if item == top3[0]:
             top_hit += 1
