@@ -7,6 +7,7 @@ Link: https://github.com/gavo46/beatles-chord-prediction
 
 # Results:
 | Model | Top-1 Accuracy | Top-3 Accuracy |
+|---|---|---|
 | Most-frequent-chord baseline | 20.9% | 42.6% |
 | Logistic regression (previous two chords) | 32.4% | 56.5% |
 
